@@ -9,6 +9,7 @@
 ---@field Client RigelClient
 ---@field DamageTypes RigelDamageTypes
 ---@field Ranking RigelRanking
+---@field Scheduler RigelScheduler
 ---@field database? { rowCount: integer } 存檔；尚未載入時為 nil
 
 ---@type string, RigelNamespace
