@@ -3,7 +3,7 @@
 
 ## Interface: 120107, 16001
 ## Title: Rigel
-## Notes: Armillary 傷害統計：原生外觀的傷害與治療排名量表
+## Notes: Armillary 傷害統計：貼近魔獸本身風格的傷害與治療排名量表
 ## Version: 0.1.0
 ## SavedVariables: RigelDatabase
 ## X-License: Apache-2.0
