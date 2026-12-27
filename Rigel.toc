@@ -3,7 +3,7 @@
 
 ## Interface: 120107, 16001
 ## Title: Rigel
-## Notes: Armillary 傷害統計：任務追蹤列表上方的兩個排名列表
+## Notes: Armillary 傷害統計：傷害與治療的排名量表
 ## Version: 0.1.0
 ## SavedVariables: RigelDatabase
 ## X-License: Apache-2.0
