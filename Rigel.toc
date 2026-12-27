@@ -11,4 +11,5 @@
 Core/Namespace.lua
 Core/Client.lua
 Core/DamageTypes.lua
+Core/Ranking.lua
 API.lua
