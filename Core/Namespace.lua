@@ -1,0 +1,16 @@
+-- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
+-- SPDX-License-Identifier: Apache-2.0
+
+-- 插件命名空間：插件名與版本常數。
+
+---@class RigelNamespace
+---@field addonName string 插件名
+---@field VERSION string 版本常數
+---@field Client RigelClient
+---@field database? { rowCount: integer } 存檔；尚未載入時為 nil
+
+---@type string, RigelNamespace
+local addonName, private = ...
+
+private.addonName = addonName
+private.VERSION = "0.1.0"

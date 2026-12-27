@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
+# SPDX-License-Identifier: Apache-2.0
+
+## Interface: 120107, 16001
+## Title: Rigel
+## Notes: Armillary 傷害統計：任務追蹤列表上方的兩個排名列表
+## Version: 0.1.0
+## SavedVariables: RigelDatabase
+## X-License: Apache-2.0
+
+Core/Namespace.lua
+Core/Client.lua
+API.lua
