@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
+# SPDX-License-Identifier: Apache-2.0
+
+name: REUSE Compliance
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    runs-on: ubuntu-latest
+    steps:
+      # 本倉庫為 SHA-256 物件格式；actions/checkout 自 v6.0.3 起支援（v4／v5 取不到 SHA-256 commit）。
+      - uses: actions/checkout@v7
+      - uses: fsfe/reuse-action@v6
