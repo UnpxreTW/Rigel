@@ -10,7 +10,7 @@ local _, private = ...
 local Client = {}
 private.Client = Client
 
--- 永恆版是 1.60 起的介面版號（16001）；正式版是六位數（120107）。
+-- 永恆版從 1.60 起，介面版號 16000 以上（目前是 16001）；正式版是六位數（目前是 120107）。
 local FOREVER_FIRST = 16000
 local FOREVER_END = 20000
 
