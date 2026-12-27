@@ -7,6 +7,7 @@
 ---@field addonName string 插件名
 ---@field VERSION string 版本常數
 ---@field Client RigelClient
+---@field DamageTypes RigelDamageTypes
 ---@field database? { rowCount: integer } 存檔；尚未載入時為 nil
 
 ---@type string, RigelNamespace
