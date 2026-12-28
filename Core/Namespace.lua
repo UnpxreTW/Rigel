@@ -12,6 +12,8 @@
 ---@field Appearance RigelAppearance
 ---@field Ranking RigelRanking
 ---@field NumberFormat RigelNumberFormat
+---@field Icon RigelIcon
+---@field Presentation RigelPresentation
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout

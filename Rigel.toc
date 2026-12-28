@@ -18,5 +18,7 @@ Core/Appearance.lua
 Core/Layout.lua
 Core/Ranking.lua
 Core/NumberFormat.lua
+Core/Icon.lua
+Core/Presentation.lua
 Core/Scheduler.lua
 API.lua
