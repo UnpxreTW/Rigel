@@ -12,6 +12,7 @@ Core/Namespace.lua
 Core/Client.lua
 Core/Readability.lua
 Core/DamageTypes.lua
+Core/Layout.lua
 Core/Ranking.lua
 Core/Scheduler.lua
 API.lua
