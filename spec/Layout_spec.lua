@@ -116,4 +116,49 @@ describe("Layout", function()
 		assert.are.equal("fallback", (Layout.placement(true, false, nil, nil)))
 		assert.are.equal("fallback", (Layout.placement(false, false, nil, before)))
 	end)
+
+	it("數字在名字那一行時，名字讓開數字，計量條不變", function()
+		assert.are.same({
+			valuePoint = "TOPRIGHT",
+			rowPoint = "TOPRIGHT",
+			valueOffset = -2,
+			nameRight = -(2 + 164 + 4),
+			barRight = 0,
+		}, Layout.numberPlacement("name", 164))
+	end)
+
+	it("數字疊在計量條上時，對齊計量條的中線，名字與計量條都不讓", function()
+		assert.are.same({
+			valuePoint = "RIGHT",
+			rowPoint = "BOTTOMRIGHT",
+			valueOffset = 12 / 2,
+			nameRight = -2,
+			barRight = 0,
+		}, Layout.numberPlacement("bar", 104))
+	end)
+
+	it("數字在計量條右側外面時，計量條讓出數字的寬；沒有數字就不讓", function()
+		assert.are.same({
+			valuePoint = "RIGHT",
+			rowPoint = "BOTTOMRIGHT",
+			valueOffset = 12 / 2,
+			nameRight = -2,
+			barRight = -(2 + 104 + 6),
+		}, Layout.numberPlacement("outside", 104))
+		assert.are.equal(0, Layout.numberPlacement("outside", 0).barRight)
+	end)
+
+	it("數字在計量條那一行時，11 級字不碰到名字，也不超出列底", function()
+		local fontSize = 11
+		local nameBottom = Layout.ROW_HEIGHT - Layout.TEXT_TOP - fontSize
+		for _, position in ipairs({ "bar", "outside" }) do
+			local center = Layout.numberPlacement(position, 104).valueOffset
+			assert.is_true(center + fontSize / 2 <= nameBottom)
+			assert.is_true(center - fontSize / 2 >= 0)
+		end
+	end)
+
+	it("不認得的數字位置照名字那一行", function()
+		assert.are.same(Layout.numberPlacement("name", 164), Layout.numberPlacement("nowhere", 164))
+	end)
 end)
