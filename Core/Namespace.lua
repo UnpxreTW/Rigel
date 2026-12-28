@@ -10,6 +10,7 @@
 ---@field Client RigelClient
 ---@field DamageTypes RigelDamageTypes
 ---@field Ranking RigelRanking
+---@field NumberFormat RigelNumberFormat
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout

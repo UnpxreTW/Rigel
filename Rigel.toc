@@ -16,5 +16,6 @@ Core/Readability.lua
 Core/DamageTypes.lua
 Core/Layout.lua
 Core/Ranking.lua
+Core/NumberFormat.lua
 Core/Scheduler.lua
 API.lua
