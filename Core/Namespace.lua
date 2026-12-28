@@ -6,6 +6,7 @@
 ---@class RigelNamespace
 ---@field addonName string 插件名
 ---@field VERSION string 版本常數
+---@field Locale RigelLocale
 ---@field Client RigelClient
 ---@field DamageTypes RigelDamageTypes
 ---@field Ranking RigelRanking

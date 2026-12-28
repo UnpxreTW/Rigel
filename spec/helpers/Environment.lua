@@ -1,14 +1,16 @@
 -- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
 -- SPDX-License-Identifier: Apache-2.0
 
--- 測試用的假遊戲環境：受限制值。
+-- 測試用的假遊戲環境：受限制值與遊戲語言。
 
 ---@class RigelTestEnvironment
 ---@field saved table<string, { value: any }> 裝上前的全域
+---@field locale string `GetLocale()` 回傳的語言代碼
 local Environment = {}
 Environment.__index = Environment
 
 local MANAGED_GLOBALS = {
+	"GetLocale",
 	"issecretvalue",
 }
 
@@ -44,7 +46,7 @@ end
 
 ---@return RigelTestEnvironment
 function Environment.new()
-	return setmetatable({ saved = {} }, Environment)
+	return setmetatable({ saved = {}, locale = "zhTW" }, Environment)
 end
 
 function Environment:install()
@@ -53,6 +55,9 @@ function Environment:install()
 		_G[name] = nil
 	end
 	_G.issecretvalue = Environment.isSecret
+	_G.GetLocale = function()
+		return self.locale
+	end
 end
 
 function Environment:uninstall()
