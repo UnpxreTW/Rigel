@@ -9,6 +9,8 @@
 ## X-License: Apache-2.0
 
 Core/Namespace.lua
+Core/Locale.lua
+Locales/zhTW.lua
 Core/Client.lua
 Core/Readability.lua
 Core/DamageTypes.lua

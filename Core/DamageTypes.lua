@@ -5,6 +5,7 @@
 
 ---@type string, RigelNamespace
 local _, private = ...
+local localize = private.Locale.text
 
 ---@class RigelDamageType
 ---@field value integer `Enum.DamageMeterType` 的值
@@ -31,23 +32,29 @@ private.DamageTypes = DamageTypes
 
 ---@type RigelDamageType[]
 DamageTypes.ORDERED = {
-	define(0, "輸出傷害", "ability_warrior_savageblow", { keepsLocalPlayer = true }),
-	define(1, "每秒傷害", "ability_dualwield", { keepsLocalPlayer = true, perSecond = true }),
-	define(2, "造成治療", "spell_holy_surgeoflight", { keepsLocalPlayer = true }),
-	define(3, "每秒治療", "spell_holy_guardianspirit", { keepsLocalPlayer = true, perSecond = true }),
-	define(4, "吸收", "spell_holy_sealofsacrifice", {
+	define(0, localize("damageTypeDamageDone"), "ability_warrior_savageblow", { keepsLocalPlayer = true }),
+	define(1, localize("damageTypeDamagePerSecond"), "ability_dualwield", {
+		keepsLocalPlayer = true,
+		perSecond = true,
+	}),
+	define(2, localize("damageTypeHealingDone"), "spell_holy_surgeoflight", { keepsLocalPlayer = true }),
+	define(3, localize("damageTypeHealingPerSecond"), "spell_holy_guardianspirit", {
+		keepsLocalPlayer = true,
+		perSecond = true,
+	}),
+	define(4, localize("damageTypeAbsorbs"), "spell_holy_sealofsacrifice", {
 		keepsLocalPlayer = true,
 		globalName = "DAMAGE_METER_TYPE_ABSORBS",
 	}),
-	define(5, "斷法", "ability_thunderclap", { keepsLocalPlayer = true, noSecondary = true }),
-	define(6, "驅散", "inv_enchant_voidsphere", { keepsLocalPlayer = true, noSecondary = true }),
-	define(7, "承受傷害", "ability_defend", { keepsLocalPlayer = true }),
-	define(8, "可避免的傷害", "ability_rogue_feigndeath", {
+	define(5, localize("damageTypeInterrupts"), "ability_thunderclap", { keepsLocalPlayer = true, noSecondary = true }),
+	define(6, localize("damageTypeDispels"), "inv_enchant_voidsphere", { keepsLocalPlayer = true, noSecondary = true }),
+	define(7, localize("damageTypeDamageTaken"), "ability_defend", { keepsLocalPlayer = true }),
+	define(8, localize("damageTypeAvoidableDamageTaken"), "ability_rogue_feigndeath", {
 		keepsLocalPlayer = true,
 		globalName = "DAMAGE_METER_TYPE_AVOIDABLE_DAMAGE_TAKEN",
 	}),
-	define(9, "死亡", "inv_misc_bone_skull_02", { isDeaths = true }),
-	define(10, "敵方承受傷害", "ability_hunter_focusedaim", { suppressIcon = true }),
+	define(9, localize("damageTypeDeaths"), "inv_misc_bone_skull_02", { isDeaths = true }),
+	define(10, localize("damageTypeEnemyDamageTaken"), "ability_hunter_focusedaim", { suppressIcon = true }),
 }
 
 ---@param value any

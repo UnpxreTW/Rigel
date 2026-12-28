@@ -3,7 +3,9 @@
 
 local function load()
 	local private = {}
-	assert(loadfile("Core/DamageTypes.lua"))("Rigel", private)
+	for _, path in ipairs({ "Core/Locale.lua", "Locales/zhTW.lua", "Core/DamageTypes.lua" }) do
+		assert(loadfile(path))("Rigel", private)
+	end
 	return private.DamageTypes
 end
 
