@@ -9,6 +9,7 @@
 ---@field Locale RigelLocale
 ---@field Client RigelClient
 ---@field DamageTypes RigelDamageTypes
+---@field Appearance RigelAppearance
 ---@field Ranking RigelRanking
 ---@field NumberFormat RigelNumberFormat
 ---@field Scheduler RigelScheduler

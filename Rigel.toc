@@ -14,6 +14,7 @@ Locales/zhTW.lua
 Core/Client.lua
 Core/Readability.lua
 Core/DamageTypes.lua
+Core/Appearance.lua
 Core/Layout.lua
 Core/Ranking.lua
 Core/NumberFormat.lua

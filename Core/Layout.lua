@@ -122,6 +122,51 @@ function Layout.valueColumns(barWidth, columnCount, hasSecondary, fullNumbers)
 	return hasSecondary, spacing, reserved(columnCount)
 end
 
+-- 數字離列右緣的距離。
+Layout.VALUE_INSET = 2
+-- 名字與數字離列上緣的距離。
+Layout.TEXT_TOP = 2
+-- 數字在計量條右側外面時，計量條右緣到數字區的距離；要大於計量條的外框凸出的寬度。
+Layout.OUTSIDE_GAP = 6
+-- 名字與同一行數字之間的距離。
+local NAME_GAP = 4
+
+---@class RigelNumberPlacement
+---@field valuePoint string 數字欄用來定位的點
+---@field rowPoint string 對到列上的點
+---@field valueOffset number 數字欄的垂直位移
+---@field nameRight number 名字右緣相對列右緣的位移
+---@field barRight number 計量條右緣相對列右緣的位移
+
+---數字放在哪裡，以及名字與計量條各要讓出多少。
+---Note: 每次呼叫都會建一張表；同一個列表的每一列結果相同，呼叫端算一次重複用。
+---@param position string `Appearance.NUMBER_POSITIONS` 各項的 `value`；不認得的照名字那一行
+---@param reserved number 數字佔掉的寬
+---@return RigelNumberPlacement
+function Layout.numberPlacement(position, reserved)
+	if position == "bar" or position == "outside" then
+		local barRight = 0
+		if position == "outside" and reserved > 0 then
+			barRight = -(Layout.VALUE_INSET + reserved + Layout.OUTSIDE_GAP)
+		end
+		return {
+			valuePoint = "RIGHT",
+			rowPoint = "BOTTOMRIGHT",
+			-- 對齊計量條的中線。
+			valueOffset = Layout.BAR_HEIGHT / 2,
+			nameRight = -Layout.VALUE_INSET,
+			barRight = barRight,
+		}
+	end
+	return {
+		valuePoint = "TOPRIGHT",
+		rowPoint = "TOPRIGHT",
+		valueOffset = -Layout.TEXT_TOP,
+		nameRight = -(Layout.VALUE_INSET + reserved + NAME_GAP),
+		barRight = 0,
+	}
+end
+
 ---@class RigelSpot
 ---@field right number 任務追蹤列表右緣，本插件框座標
 ---@field top number 任務追蹤列表上緣，本插件框座標

@@ -9,6 +9,10 @@
 local _, private = ...
 
 private.Locale.register("zhTW", {
+	-- 外觀的可選項目
+	numberPositionName = "名字那一行的右側",
+	numberPositionBar = "疊在計量條上靠右",
+	numberPositionOutside = "計量條右側外面",
 	-- 統計類型
 	damageTypeDamageDone = "輸出傷害",
 	damageTypeDamagePerSecond = "每秒傷害",
