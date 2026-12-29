@@ -20,5 +20,7 @@ Core/Ranking.lua
 Core/NumberFormat.lua
 Core/Icon.lua
 Core/Presentation.lua
+Core/Sessions.lua
+Core/PanelModel.lua
 Core/Scheduler.lua
 API.lua

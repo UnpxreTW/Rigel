@@ -14,6 +14,8 @@
 ---@field NumberFormat RigelNumberFormat
 ---@field Icon RigelIcon
 ---@field Presentation RigelPresentation
+---@field Sessions RigelSessions
+---@field PanelModel RigelPanelModel
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout
