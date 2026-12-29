@@ -1,10 +1,11 @@
 -- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
 -- SPDX-License-Identifier: Apache-2.0
 
--- 測試用的假遊戲環境：受限制值、遊戲語言與遊戲的數字函式。
+-- 測試用的假遊戲環境：受限制值、介面版號、遊戲語言與遊戲的數字函式。
 
 ---@class RigelTestEnvironment
 ---@field saved table<string, { value: any }> 裝上前的全域
+---@field interfaceVersion integer `GetBuildInfo()` 回傳的介面版號
 ---@field locale string `GetLocale()` 回傳的語言代碼
 ---@field configurations table[] 傳給 `CreateAbbreviateConfig` 的斷點，依呼叫順序
 local Environment = {}
@@ -14,6 +15,7 @@ local MANAGED_GLOBALS = {
 	"AbbreviateNumbers",
 	"BreakUpLargeNumbers",
 	"CreateAbbreviateConfig",
+	"GetBuildInfo",
 	"GetLocale",
 	"issecretvalue",
 }
@@ -79,7 +81,8 @@ end
 
 ---@return RigelTestEnvironment
 function Environment.new()
-	return setmetatable({ saved = {}, locale = "zhTW", configurations = {} }, Environment)
+	local environment = { saved = {}, interfaceVersion = 120107, locale = "zhTW", configurations = {} }
+	return setmetatable(environment, Environment)
 end
 
 function Environment:install()
@@ -103,6 +106,9 @@ function Environment:install()
 	end
 	_G.BreakUpLargeNumbers = function(value)
 		return describeNumber("完整:", value)
+	end
+	_G.GetBuildInfo = function()
+		return "0.0.0", "0", "", self.interfaceVersion
 	end
 	_G.GetLocale = function()
 		return self.locale
