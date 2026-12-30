@@ -5,6 +5,7 @@
 ## Title: Rigel
 ## Notes: Armillary 量表外觀：內建傷害統計的另一種外觀，更接近魔獸本身風格
 ## Version: 0.1.0
+## IconTexture: Interface\AddOns\Rigel\Media\Icon
 ## SavedVariables: RigelDatabase
 ## X-License: Apache-2.0
 
