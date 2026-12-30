@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="290">
+<title>Rigel</title>
+<style>.p{box-sizing:border-box;width:100%;height:290px;padding:30px 40px;border:1px solid #d1d9e0;border-radius:12px;background:#f6f8fa;color:#59636e;display:flex;flex-direction:column;justify-content:center;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow:hidden}
+.zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.p b{display:block;font-size:38px;line-height:1.2;color:#1f2328}.p p{margin:8px 0 14px;font-size:21px;line-height:1.35;color:#1f2328}.p ul{margin:0;padding-left:20px}.p li{margin:6px 0}.p li::marker{color:#0b7a75}
+@media(max-width:560px){.p{padding:20px;font-size:15px}.p b{font-size:28px}.p p{font-size:18px;margin:6px 0 10px}.p li{margin:4px 0}}
+.o{position:relative;width:100%;height:290px;overflow:hidden}
+.f{display:flex;flex-wrap:wrap;align-content:flex-start;width:8.6em;font:20px monospace}
+.k{flex:none;height:290px;white-space:nowrap;visibility:hidden}.k input{all:unset;font:20px monospace;letter-spacing:1em}
+.m{flex:none;width:1px;height:290px}.m .p{position:absolute;left:0}.m .en{margin-top:-290px}</style>
+<switch>
+<foreignObject systemLanguage="zh" width="100%" height="290"><div xmlns="http://www.w3.org/1999/xhtml"><div class="p zh" lang="zh-Hant-TW"><b>Rigel</b><p>魔獸世界內建傷害統計的另一種外觀，更接近魔獸本身風格。</p><ul><li>屬於 Astrolabe 插件組，支援正式版與永恆版。</li><li>實驗性，內容還不完整，目前不能安裝使用。</li></ul></div></div></foreignObject>
+<foreignObject width="100%" height="290"><div xmlns="http://www.w3.org/1999/xhtml" class="o"><div class="f"><div class="k"><input type="submit"/><input type="reset"/></div><div class="m"><div class="p zh" lang="zh-Hant-TW"><b>Rigel</b><p>魔獸世界內建傷害統計的另一種外觀，更接近魔獸本身風格。</p><ul><li>屬於 Astrolabe 插件組，支援正式版與永恆版。</li><li>實驗性，內容還不完整，目前不能安裝使用。</li></ul></div>
+<div class="p en" lang="en"><b>Rigel</b><p>World of Warcraft addon that restyles the built-in damage meter to look closer to the game itself.</p><ul><li>Part of the Astrolabe addon suite, for Retail and Forever.</li><li>Experimental and incomplete. Not usable yet.</li></ul></div></div></div></div></foreignObject>
+</switch>
+</svg>
