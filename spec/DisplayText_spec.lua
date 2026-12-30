@@ -84,13 +84,18 @@ describe("畫面字串", function()
 				end
 			end
 		end
+		local shownCount = 0
 		for line in io.lines("Rigel.toc") do
-			local shown = string.match(line, "^## Title: (.*)$") or string.match(line, "^## Notes: (.*)$")
+			local shown = string.match(line, "^## Title: (.*)$")
+				or string.match(line, "^## Notes: (.*)$")
+				or string.match(line, "^## Notes%-zhTW: (.*)$")
 			if shown then
+				shownCount = shownCount + 1
 				scan("Rigel.toc", '"' .. shown .. '"', 0, found)
 			end
 		end
 		assert.are.same({}, found)
+		assert.are.equal(3, shownCount)
 	end)
 
 	it("掃描抓得到間隔號", function()
