@@ -3,7 +3,7 @@
 
 ## Interface: 120107, 16001
 ## Title: Rigel
-## Notes: Armillary 量表外觀：內建傷害統計的另一種外觀，更接近魔獸本身風格
+## Notes: Astrolabe 量表外觀：內建傷害統計的另一種外觀，更接近魔獸本身風格
 ## Version: 0.1.0
 ## SavedVariables: RigelDatabase
 ## X-License: Apache-2.0
