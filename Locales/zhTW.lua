@@ -3,7 +3,7 @@
 
 -- 繁體中文字串表，也是基準表：其他語言查不到的字都從這裡取。
 --
--- Note: 鍵名以用處開頭（例：`damageType…`）。
+-- Note: 鍵名以用處開頭（例：`damageType…`）；字裡的 `%d` 會換成數字，翻譯時要留著。
 
 ---@type string, RigelNamespace
 local _, private = ...
@@ -25,4 +25,9 @@ private.Locale.register("zhTW", {
 	damageTypeAvoidableDamageTaken = "可避免的傷害",
 	damageTypeDeaths = "死亡",
 	damageTypeEnemyDamageTaken = "敵方承受傷害",
+	-- 場次與右鍵面板
+	sessionCurrent = "目前這場",
+	sessionOverall = "整場",
+	sessionNumbered = "戰鬥 %d",
+	panelClearAll = "清除全部戰鬥資料（兩個列表一起）",
 })

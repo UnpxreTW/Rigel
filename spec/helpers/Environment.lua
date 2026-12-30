@@ -2,6 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 
 -- 測試用的假遊戲環境：受限制值、介面版號、遊戲語言與遊戲的數字函式。
+-- 傷害統計由各規格自己放進 `C_DamageMeter`，跑完會還原。
 
 ---@class RigelTestEnvironment
 ---@field saved table<string, { value: any }> 裝上前的全域
@@ -14,9 +15,14 @@ Environment.__index = Environment
 local MANAGED_GLOBALS = {
 	"AbbreviateNumbers",
 	"BreakUpLargeNumbers",
+	"C_DamageMeter",
 	"CreateAbbreviateConfig",
+	"DAMAGE_METER_COMBAT_NUMBER",
+	"DAMAGE_METER_CURRENT_SESSION",
+	"DAMAGE_METER_OVERALL_SESSION",
 	"GetBuildInfo",
 	"GetLocale",
+	"SecondsToClock",
 	"issecretvalue",
 }
 
