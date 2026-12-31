@@ -16,6 +16,7 @@
 ---@field Presentation RigelPresentation
 ---@field Sessions RigelSessions
 ---@field PanelModel RigelPanelModel
+---@field Panel RigelPanel
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout
