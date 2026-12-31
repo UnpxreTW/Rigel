@@ -10,6 +10,22 @@ local _, private = ...
 
 private.Locale.register("zhTW", {
 	-- 外觀的可選項目
+	backgroundPlain = "純色",
+	backgroundMeter = "內建傷害統計的底",
+	backgroundParchment = "羊皮紙",
+	borderNone = "沒有",
+	borderWood = "木框",
+	borderTextPanel = "文字板框",
+	borderTooltip = "提示框細邊",
+	borderDialogBox = "對話框",
+	borderToast = "通知框",
+	borderMetal = "金屬框",
+	borderThinLine = "細線框",
+	placementTracker = "貼齊任務列表上緣",
+	barMaterialCastingBar = "施法條",
+	barMaterialCooldownManager = "冷卻管理器的條",
+	barMaterialFrameBar = "白色進度條",
+	barMaterialPlain = "純色",
 	numberPositionName = "名字那一行的右側",
 	numberPositionBar = "疊在計量條上靠右",
 	numberPositionOutside = "計量條右側外面",
