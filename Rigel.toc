@@ -25,4 +25,5 @@ Core/Presentation.lua
 Core/Sessions.lua
 Core/PanelModel.lua
 Core/Scheduler.lua
+UI/Header.lua
 API.lua

@@ -19,6 +19,7 @@
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout
+---@field Header RigelHeader
 ---@field database? { rowCount: integer } 存檔；尚未載入時為 nil
 
 ---@type string, RigelNamespace
