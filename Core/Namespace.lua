@@ -17,6 +17,7 @@
 ---@field Sessions RigelSessions
 ---@field Breakdown RigelBreakdown
 ---@field PanelModel RigelPanelModel
+---@field Panel RigelPanel
 ---@field Scheduler RigelScheduler
 ---@field Readability RigelReadability
 ---@field Layout RigelLayout
