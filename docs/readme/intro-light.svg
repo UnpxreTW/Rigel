@@ -1,16 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="290">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="240">
 <title>Rigel</title>
-<style>.p{box-sizing:border-box;width:100%;height:290px;padding:30px 40px;border:1px solid #d1d9e0;border-radius:12px;background:#f6f8fa;color:#59636e;display:flex;flex-direction:column;justify-content:center;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow:hidden}
-.zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
-.p b{display:block;font-size:38px;line-height:1.2;color:#1f2328}.p p{margin:8px 0 14px;font-size:21px;line-height:1.35;color:#1f2328}.p ul{margin:0;padding-left:20px}.p li{margin:6px 0}.p li::marker{color:#0b7a75}
-@media(max-width:560px){.p{padding:20px;font-size:15px}.p b{font-size:28px}.p p{font-size:18px;margin:6px 0 10px}.p li{margin:4px 0}}
-.o{position:relative;width:100%;height:290px;overflow:hidden}
+<style><![CDATA[:root{color-scheme:light;--page:#fff;--gh:#1f2328;--line:#d1d9e0;--pan:#f5f1e8;--rim:#cdbf9f;--nm:#6b4710;--tx:#2b2418;--li:#665c4b}
+*{box-sizing:border-box;margin:0;padding:0}.pg{font-family:-apple-system,system-ui,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans TC",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(758px,100% - 12px);margin:0 auto;padding:16px 0 1px}
+.box{--k:14px;--p:polygon(var(--k) 0,calc(100% - var(--k)) 0,100% var(--k),100% calc(100% - var(--k)),calc(100% - var(--k)) 100%,var(--k) 100%,0 calc(100% - var(--k)),0 var(--k));container-type:inline-size;position:relative;overflow:hidden;margin-bottom:16px;background:var(--rim);clip-path:var(--p);height:240px}
+.box:before{content:"";position:absolute;inset:1px;background:var(--pan);clip-path:var(--p)}
+.in{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;height:100%;padding:16px}
+.ic{display:block;width:64px;height:64px;margin-right:12px}
+.eb,.dt,.st{font-size:14px;line-height:20px;font-weight:400;color:var(--li)}
+.nm{font-size:32px;line-height:36px;font-weight:700;letter-spacing:-.01em;color:var(--nm)}
+.tag{font-size:16px;line-height:22px;font-weight:600;color:var(--tx);text-wrap:balance}
+.dt,.st{text-wrap:pretty}
+@container(min-width:430px){.ic{width:80px;height:80px;margin-right:16px}}
+@container(min-width:600px){.in{padding:32px 16px 32px 32px;grid-template-rows:1fr repeat(5,auto) 1fr}.ic{width:176px;height:176px;margin-right:24px;grid-row:1/-1;align-self:center}.eb,.nm,.tag,.dt,.st{grid-column:2}.eb{grid-row:2}.nm{grid-row:3}.tag{grid-row:4;line-height:24px}.dt{grid-row:5}.st{grid-row:6}}
+.eb{font-weight:600}.dt,.st{font-size:16px;line-height:22px}
+@container(max-width:599.9px){.ic{grid-row:1/span 2;align-self:center}.eb,.nm{grid-column:2}.eb{align-self:end}.nm{align-self:start}.tag,.dt,.st{grid-column:1/-1}.tag{margin-top:12px}}
+@container(max-width:299.9px){.in{padding:12px}.tag{margin-top:8px}}
+@container(min-width:600px){.tag{margin-top:16px}.dt,.st{line-height:24px}}
+.pg{width:100%;height:240px}
+.o{position:relative;width:100%;height:240px;overflow:hidden}
 .f{display:flex;flex-wrap:wrap;align-content:flex-start;width:8.6em;font:20px monospace}
-.k{flex:none;height:290px;white-space:nowrap;visibility:hidden}.k input{all:unset;font:20px monospace;letter-spacing:1em}
-.m{flex:none;width:1px;height:290px}.m .p{position:absolute;left:0}.m .en{margin-top:-290px}</style>
+.k{flex:none;height:240px;white-space:nowrap;visibility:hidden}.k input{all:unset;font:20px monospace;letter-spacing:1em}
+.m{flex:none;width:1px;height:240px}.m>.pg{position:absolute;left:0}.m>.en{margin-top:-240px}]]></style>
+<symbol id="art" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="rb" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#23375b"/>
+<stop offset="1" stop-color="#1a2b47"/>
+</linearGradient>
+<radialGradient id="rg" gradientUnits="userSpaceOnUse" cx="32" cy="32" r="22">
+<stop stop-color="#6ca0dc" stop-opacity=".62"/>
+<stop offset=".3" stop-color="#6ca0dc" stop-opacity=".42"/>
+<stop offset=".62" stop-color="#6ca0dc" stop-opacity=".12"/>
+<stop offset="1" stop-color="#6ca0dc" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="rc">
+<polygon points="9.80,5.40 54.20,5.40 58.60,9.80 58.60,54.20 54.20,58.60 9.80,58.60 5.40,54.20 5.40,9.80"/>
+</clipPath>
+<clipPath id="ro">
+<polygon points="7.20,1.00 56.80,1.00 63.00,7.20 63.00,56.80 56.80,63.00 7.20,63.00 1.00,56.80 1.00,7.20"/>
+</clipPath>
+</defs>
+<polygon points="6.00,0.00 58.00,0.00 64.00,6.00 64.00,58.00 58.00,64.00 6.00,64.00 0.00,58.00 0.00,6.00" fill="#0b0c0e"/>
+<g clip-path="url(#ro)">
+<polygon points="7.20,1.00 56.80,1.00 54.20,5.40 9.80,5.40" fill="#e2bd6c"/>
+<polygon points="56.80,1.00 63.00,7.20 58.60,9.80 54.20,5.40" fill="#8f6a2c"/>
+<polygon points="63.00,7.20 63.00,56.80 58.60,54.20 58.60,9.80" fill="#6b4a1c"/>
+<polygon points="63.00,56.80 56.80,63.00 54.20,58.60 58.60,54.20" fill="#4f3512"/>
+<polygon points="56.80,63.00 7.20,63.00 9.80,58.60 54.20,58.60" fill="#5c3f17"/>
+<polygon points="7.20,63.00 1.00,56.80 5.40,54.20 9.80,58.60" fill="#8a6528"/>
+<polygon points="1.00,56.80 1.00,7.20 5.40,9.80 5.40,54.20" fill="#c99f4f"/>
+<polygon points="1.00,7.20 7.20,1.00 9.80,5.40 5.40,9.80" fill="#f3d99a"/>
+<g stroke="#ffe9b4" stroke-width=".16" opacity=".38">
+<path d="M22.69 1.79L25.68 1.64"/>
+<path d="M23.54 4.82L27.03 2.82"/>
+<path d="M49.67 3.27L51.65 4.00"/>
+<path d="M23.04 4.88L25.34 3.41"/>
+<path d="M60.32 12.69L60.14 15.21"/>
+<path d="M61.61 51.04L60.44 52.91"/>
+<path d="M61.40 25.20L60.43 27.50"/>
+<path d="M41.18 61.71L37.51 61.65"/>
+<path d="M35.61 60.08L34.44 61.37"/>
+<path d="M18.78 60.97L14.61 61.89"/>
+<path d="M26.77 59.44L23.98 61.70"/>
+<path d="M31.68 61.82L28.21 59.59"/>
+<path d="M42.02 59.70L39.05 59.70"/>
+<path d="M2.53 48.88L2.46 45.30"/>
+<path d="M2.97 36.48L4.69 34.09"/>
+<path d="M4.77 53.03L4.92 49.28"/>
+<path d="M3.31 26.06L2.70 24.06"/>
+<path d="M3.55 51.04L4.31 48.84"/>
+</g>
+<g stroke="#2a1b07" stroke-width=".24" opacity=".55">
+<path d="M27.22 3.62L28.49 1.67"/>
+<path d="M31.91 3.74L34.79 3.45"/>
+<path d="M60.48 27.51L60.36 28.52"/>
+<path d="M59.94 39.64L62.26 41.15"/>
+<path d="M59.82 26.01L60.52 26.93"/>
+<path d="M4.71 14.59L4.09 12.67"/>
+</g>
+<g fill="#1c1206" opacity=".85">
+<polygon points="18.95,1.00 20.29,1.89 21.14,1.62 21.65,1.00"/>
+<polygon points="35.17,1.00 36.28,1.59 37.32,1.41 38.10,1.00"/>
+<polygon points="8.51,1.00 10.33,1.78 11.42,1.55 12.03,1.00"/>
+<polygon points="18.16,1.00 20.03,1.98 21.31,1.69 22.12,1.00"/>
+<polygon points="44.58,5.40 45.70,4.67 46.31,5.40"/>
+<polygon points="17.03,5.40 17.84,4.86 19.05,5.40"/>
+<polygon points="31.82,5.40 32.94,4.70 34.03,5.40"/>
+<polygon points="63.00,10.89 61.90,12.73 62.23,13.70 63.00,14.19"/>
+<polygon points="63.00,22.49 61.63,23.29 62.04,23.64 63.00,23.77"/>
+<polygon points="63.00,29.19 61.62,30.52 62.03,31.59 63.00,32.38"/>
+<polygon points="63.00,39.68 62.09,40.98 62.36,42.34 63.00,43.43"/>
+<polygon points="58.60,43.19 59.09,44.18 58.60,44.86"/>
+<polygon points="58.60,46.61 59.72,47.59 58.60,47.67"/>
+<polygon points="58.60,19.39 59.49,20.42 58.60,21.99"/>
+<polygon points="27.36,63.00 26.68,61.98 25.94,62.29 25.33,63.00"/>
+<polygon points="38.18,63.00 37.17,61.91 36.47,62.23 36.01,63.00"/>
+<polygon points="30.09,63.00 28.71,61.81 27.41,62.17 26.39,63.00"/>
+<polygon points="14.64,63.00 13.87,61.51 12.46,61.96 11.07,63.00"/>
+<polygon points="25.74,58.60 25.06,59.15 24.57,58.60"/>
+<polygon points="14.68,58.60 13.05,59.38 12.19,58.60"/>
+<polygon points="24.09,58.60 23.33,59.17 22.82,58.60"/>
+<polygon points="1.00,29.71 1.59,28.96 1.41,28.26 1.00,27.73"/>
+<polygon points="1.00,18.17 1.61,16.82 1.43,15.39 1.00,14.23"/>
+<polygon points="1.00,19.75 1.67,19.03 1.47,18.16 1.00,17.42"/>
+<polygon points="1.00,42.86 2.37,41.22 1.96,40.18 1.00,39.54"/>
+<polygon points="5.40,51.20 4.20,50.79 5.40,49.22"/>
+<polygon points="5.40,24.01 4.87,23.15 5.40,22.53"/>
+<polygon points="5.40,13.69 4.96,12.57 5.40,11.90"/>
+</g>
+<g stroke="#f6dfa6" stroke-width=".25" opacity=".7">
+<path d="M20.29 1.89L21.29 1.66"/>
+<path d="M36.28 1.59L37.46 1.44"/>
+<path d="M10.33 1.78L11.61 1.58"/>
+<path d="M20.03 1.98L21.51 1.74"/>
+<path d="M61.90 12.73L62.17 13.89"/>
+<path d="M61.63 23.29L61.98 23.72"/>
+<path d="M61.62 30.52L61.97 31.75"/>
+<path d="M62.09 40.98L62.32 42.51"/>
+<path d="M26.68 61.98L25.85 62.24"/>
+<path d="M37.17 61.91L36.36 62.18"/>
+<path d="M28.71 61.81L27.23 62.11"/>
+<path d="M13.87 61.51L12.32 61.88"/>
+<path d="M1.59 28.96L1.44 28.16"/>
+<path d="M1.61 16.82L1.46 15.20"/>
+<path d="M1.67 19.03L1.51 18.05"/>
+<path d="M2.37 41.22L2.03 40.00"/>
+</g>
+</g>
+<polygon points="7.35,1.25 56.65,1.25 62.75,7.35 62.75,56.65 56.65,62.75 7.35,62.75 1.25,56.65 1.25,7.35" fill="none" stroke="#ffe7ad" stroke-width=".35" opacity=".35"/>
+<polygon points="9.50,4.90 54.50,4.90 59.10,9.50 59.10,54.50 54.50,59.10 9.50,59.10 4.90,54.50 4.90,9.50" fill="none" stroke="#1a1005" stroke-width="1.1"/>
+<g clip-path="url(#rc)">
+<rect width="64" height="64" fill="url(#rb)"/>
+<circle cx="32" cy="32" r="22" fill="url(#rg)"/>
+<g stroke="#84c0ff" stroke-width="1.5" opacity=".8">
+<path d="M32 32L10.17 -8.0"/>
+<path d="M32 32L-8.0 39.08"/>
+</g>
+<path d="M42.41 32.00L42.19 32.01L41.56 32.07L40.59 32.26L39.35 32.64L37.98 33.27L36.58 34.16L35.28 35.28L34.16 36.58L33.27 37.98L32.64 39.35L32.26 40.59L32.07 41.56L32.01 42.19L32.00 42.41L31.99 42.19L31.93 41.56L31.74 40.59L31.36 39.35L30.73 37.98L29.84 36.58L28.72 35.28L27.42 34.16L26.02 33.27L24.65 32.64L23.41 32.26L22.44 32.07L21.81 32.01L21.59 32.00L21.81 31.99L22.44 31.93L23.41 31.74L24.65 31.36L26.02 30.73L27.42 29.84L28.72 28.72L29.84 27.42L30.73 26.02L31.36 24.65L31.74 23.41L31.93 22.44L31.99 21.81L32.00 21.59L32.01 21.81L32.07 22.44L32.26 23.41L32.64 24.65L33.27 26.02L34.16 27.42L35.28 28.72L36.58 29.84L37.98 30.73L39.35 31.36L40.59 31.74L41.56 31.93L42.19 31.99Z" fill="#ebf5ff"/>
+<path d="M40.95 32.00L40.76 32.01L40.22 32.06L39.38 32.22L38.32 32.55L37.14 33.09L35.94 33.85L34.82 34.82L33.85 35.94L33.09 37.14L32.55 38.32L32.22 39.38L32.06 40.22L32.01 40.76L32.00 40.95L31.99 40.76L31.94 40.22L31.78 39.38L31.45 38.32L30.91 37.14L30.15 35.94L29.18 34.82L28.06 33.85L26.86 33.09L25.68 32.55L24.62 32.22L23.78 32.06L23.24 32.01L23.05 32.00L23.24 31.99L23.78 31.94L24.62 31.78L25.68 31.45L26.86 30.91L28.06 30.15L29.18 29.18L30.15 28.06L30.91 26.86L31.45 25.68L31.78 24.62L31.94 23.78L31.99 23.24L32.00 23.05L32.01 23.24L32.06 23.78L32.22 24.62L32.55 25.68L33.09 26.86L33.85 28.06L34.82 29.18L35.94 30.15L37.14 30.91L38.32 31.45L39.38 31.78L40.22 31.94L40.76 31.99Z" fill="#fff"/>
+<circle cx="32" cy="32" r="2.71" fill="#fff"/>
+</g>
+</symbol>
 <switch>
-<foreignObject systemLanguage="zh" width="100%" height="290"><div xmlns="http://www.w3.org/1999/xhtml"><div class="p zh" lang="zh-Hant-TW"><b>Rigel</b><p>魔獸世界內建傷害統計的另一種外觀，更接近魔獸本身風格。</p><ul><li>屬於 Astrolabe 插件組，支援正式版與永恆版。</li><li>實驗性，內容還不完整，目前不能安裝使用。</li></ul></div></div></foreignObject>
-<foreignObject width="100%" height="290"><div xmlns="http://www.w3.org/1999/xhtml" class="o"><div class="f"><div class="k"><input type="submit"/><input type="reset"/></div><div class="m"><div class="p zh" lang="zh-Hant-TW"><b>Rigel</b><p>魔獸世界內建傷害統計的另一種外觀，更接近魔獸本身風格。</p><ul><li>屬於 Astrolabe 插件組，支援正式版與永恆版。</li><li>實驗性，內容還不完整，目前不能安裝使用。</li></ul></div>
-<div class="p en" lang="en"><b>Rigel</b><p>World of Warcraft addon that restyles the built-in damage meter to look closer to the game itself.</p><ul><li>Part of the Astrolabe addon suite, for Retail and Forever.</li><li>Experimental and incomplete. Not usable yet.</li></ul></div></div></div></div></foreignObject>
+<foreignObject systemLanguage="zh" width="100%" height="240">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<div class="pg zh " lang="zh-Hant-TW">
+<div class="box" lang="zh-Hant-TW" style="margin: 0px; width: 100%;">
+<div class="in">
+<svg class="ic" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 64 64">
+<use href="#art"/>
+</svg>
+<div class="eb">魔獸世界插件 · Astrolabe 系列</div>
+<h1 class="nm">Rigel</h1>
+<p class="tag">讓傷害統計看起來就像遊戲原本的一部分。</p>
+<p class="dt">輕量，開箱即用。</p>
+<p class="st">支援正式版與永恆版。</p>
+</div>
+</div>
+</div>
+</div>
+</foreignObject>
+<foreignObject width="100%" height="240">
+<div xmlns="http://www.w3.org/1999/xhtml" class="o">
+<div class="f">
+<div class="k"><input type="submit"/><input type="reset"/></div>
+<div class="m">
+<div class="pg zh " lang="zh-Hant-TW">
+<div class="box" lang="zh-Hant-TW" style="margin: 0px; width: 100%;">
+<div class="in">
+<svg class="ic" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 64 64">
+<use href="#art"/>
+</svg>
+<div class="eb">魔獸世界插件 · Astrolabe 系列</div>
+<h1 class="nm">Rigel</h1>
+<p class="tag">讓傷害統計看起來就像遊戲原本的一部分。</p>
+<p class="dt">輕量，開箱即用。</p>
+<p class="st">支援正式版與永恆版。</p>
+</div>
+</div>
+</div>
+<div class="pg en " lang="en">
+<div class="box" lang="en" style="margin: 0px; width: 100%;">
+<div class="in">
+<svg class="ic" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 64 64">
+<use href="#art"/>
+</svg>
+<div class="eb">World of Warcraft addon · Astrolabe series</div>
+<h1 class="nm">Rigel</h1>
+<p class="tag">Makes your damage meter look like part of the game.</p>
+<p class="dt">Lightweight, and works right out of the box.</p>
+<p class="st">For Retail and WoW Forever.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</foreignObject>
 </switch>
 </svg>
